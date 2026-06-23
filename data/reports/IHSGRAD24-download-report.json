@@ -1,0 +1,12 @@
+{
+  "gallery": "IHSGRAD24",
+  "expected": 11470,
+  "downloaded": 11469,
+  "missing": [
+    {
+      "name": "INDEPENDENCE_DIPW_0765.jpg",
+      "photo_id": "eff5228e-d574-4abc-8012-804316286c8d",
+      "reason": "PhotoDay CDN returns HTTP 500 for original and every resized watermarked variant tested"
+    }
+  ]
+}

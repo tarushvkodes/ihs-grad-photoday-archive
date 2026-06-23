@@ -1,0 +1,17 @@
+.DS_Store
+
+# Downloaded photo folders are intentionally not committed.
+IHSGRAD*/
+IHSGRAD*-favorites/
+
+# Full manifests include direct CDN URLs and should stay local/private.
+IHSGRAD*-manifest.json
+IHSGRAD*-favorites-manifest.json
+
+# Keep local run outputs at the repo root; publish curated copies in data/reports.
+/IHSGRAD*-download-report.json
+/IHSGRAD*-favorites-report.json
+
+# Temporary files from interrupted runs.
+*.part
+tmp/

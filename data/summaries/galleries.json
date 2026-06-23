@@ -1,0 +1,99 @@
+[
+  {
+    "gallery": "IHSGRAD23",
+    "job": null,
+    "count": 10429,
+    "first_10_filenames": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "url_timestamp_utc": {
+      "min": "2023-06-20T18:37:02+00:00",
+      "median": "2023-06-20T22:09:06+00:00",
+      "max": "2023-06-20T23:05:38+00:00"
+    }
+  },
+  {
+    "gallery": "IHSGRAD24",
+    "job": null,
+    "count": 11470,
+    "first_10_filenames": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "url_timestamp_utc": {
+      "min": "2024-06-20T22:18:40+00:00",
+      "median": "2024-06-21T05:51:24+00:00",
+      "max": "2024-06-21T18:41:50+00:00"
+    }
+  },
+  {
+    "gallery": "IHSGRAD25",
+    "job": null,
+    "count": 6186,
+    "first_10_filenames": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "url_timestamp_utc": {
+      "min": "2025-06-23T15:39:06+00:00",
+      "median": "2025-06-23T18:18:10+00:00",
+      "max": "2025-06-23T19:48:54+00:00"
+    }
+  },
+  {
+    "gallery": "IHSGRAD26",
+    "job": {
+      "id": "c498d17f-ed7c-4993-b36a-87a94095c03d",
+      "name": "Independence HS Graduation 2026",
+      "date": "2026-06-17T04:00:00.000Z",
+      "created_at": "2026-02-11T15:17:09.809Z",
+      "opened_at": "2026-06-23T06:37:43.446Z",
+      "last_published_at": "2026-06-23T06:37:43.350Z",
+      "updated_at": "2026-06-23T13:06:38.938Z",
+      "job_status": "onsale"
+    },
+    "count": 19087,
+    "first_10_filenames": [
+      "IHS_CAN1_0001.jpg",
+      "IHS_CAN1_0002.jpg",
+      "IHS_CAN1_0003.jpg",
+      "IHS_CAN1_0004.jpg",
+      "IHS_CAN1_0005.jpg",
+      "IHS_CAN1_0006.jpg",
+      "IHS_CAN1_0007.jpg",
+      "IHS_CAN1_0008.jpg",
+      "IHS_CAN1_0009.jpg",
+      "IHS_CAN1_0010.jpg"
+    ],
+    "url_timestamp_utc": {
+      "min": "2026-06-22T21:54:35+00:00",
+      "median": "2026-06-23T02:43:03+00:00",
+      "max": "2026-06-23T09:21:19+00:00"
+    }
+  }
+]

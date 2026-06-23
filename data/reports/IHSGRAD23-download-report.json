@@ -1,0 +1,11 @@
+{
+  "gallery": "IHSGRAD23",
+  "expected": 10429,
+  "downloaded": 10429,
+  "missing": [],
+  "validation": {
+    "partial_files": 0,
+    "zero_byte_files": 0,
+    "non_jpeg_files": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "gallery": "IHSGRAD26",
+  "job_id": "c498d17f-ed7c-4993-b36a-87a94095c03d",
+  "finished_at": "2026-06-23T13:17:02.124446+00:00",
+  "expected": 19087,
+  "counts": {
+    "ok_existing": 0,
+    "ok_downloaded": 19087,
+    "failed": 0
+  },
+  "folder": "/Users/tarushvkosgi/Documents/gradphotos/IHSGRAD26",
+  "actual_jpegs": 19087,
+  "missing": [],
+  "missing_count": 0,
+  "extra": [],
+  "extra_count": 0,
+  "invalid_jpegs": [],
+  "invalid_jpegs_count": 0,
+  "failures": [],
+  "failure_count": 0,
+  "bytes_sum_seen_by_downloader": 34487133091,
+  "elapsed_seconds": 497.47
+}
